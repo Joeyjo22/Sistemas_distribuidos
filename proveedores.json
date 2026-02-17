@@ -1,0 +1,29 @@
+[
+    {
+        "ID_Proveedor": 1,
+        "Nombre_Empresa": "Distribuidora Lopez",
+        "RFC": "LOPJ900101ABC",
+        "Direccion_Fiscal": "Av. Reforma 123, CDMX",
+        "Telefono": "6561234567",
+        "Correo_Contacto": "contacto@lopez.com",
+        "Terminos_Pago": 30
+    },
+    {
+        "ID_Proveedor": 2,
+        "Nombre_Empresa": "Empresa A",
+        "RFC": "RFC123",
+        "Direccion_Fiscal": "Calle 1",
+        "Telefono": "1234567890",
+        "Correo_Contacto": "correo@empresa.com",
+        "Terminos_Pago": 30
+    },
+     {
+        "ID_Proveedor": 3,
+        "Nombre_Empresa": "Empresa Nueva",
+        "RFC": "RFC999",
+        "Direccion_Fiscal": "Calle 99",
+        "Telefono": "5555555555",
+        "Correo_Contacto": "nuevo@empresa.com",
+        "Terminos_Pago": 45
+    }
+]
